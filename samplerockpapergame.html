@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+    <head>
+        <title>
+            Rock Paper Scissor
+        </title>
+    </head>
+    <body>
+        <button onclick = "
+            const r = Math.random();
+            let c = '';
+            if(r >= 0 && r < 1/3){
+                c = 'rock';
+            }else if (r >= 1/3 && r < 2/3){
+                c = 'paper';
+            }else if (r >= 2/3 && r < 1){
+                c = 'scissors';
+            }
+            console.log(c);
+            let result = '';
+            if(c === 'rock'){
+                result = 'Tie..!';
+            }else if(c === 'paper'){
+                result = 'You Loose..!'
+            }else if (c === 'scissors') {
+                result = 'You Win..!'
+            }
+            console.log(result);
+            alert(`You selected Rock. Computer selected ${c}. And the result is ${result}`);
+            ">Rock</button>
+        <button onclick = "const r = Math.random();
+            let c = '';
+            if(r >= 0 && r < 1/3){
+                c = 'rock';
+            }else if (r >= 1/3 && r < 2/3){
+                c = 'paper';
+            }else if (r >= 2/3 && r < 1){
+                c = 'scissors';
+            }
+            console.log(c);
+            let result = '';
+            if(c === 'rock'){
+                result = 'You Win..!';
+            }else if(c === 'paper'){
+                result = 'Tie..!'
+            }else if (c === 'scissors') {
+                result = 'You Loose..!'
+            }
+            console.log(result);
+            alert(`You selected Paper. Computer selected ${c}. And the result is ${result}`);
+        ">Paper</button>
+        <button onclick = "const r = Math.random();
+            let c = '';
+            if(r >= 0 && r < 1/3){
+                c = 'rock';
+            }else if (r >= 1/3 && r < 2/3){
+                c = 'paper';
+            }else if (r >= 2/3 && r < 1){
+                c = 'scissors';
+            }
+            console.log(c);
+            let result = '';
+            if(c === 'rock'){
+                result = 'You Loose..!';
+            }else if(c === 'paper'){
+                result = 'You win..!'
+            }else if (c === 'scissors') {
+                result = 'Tiee..!'
+            }
+            console.log(result);
+            alert(`You selected sicissors. Computer selected ${c}. And the result is ${result}`);
+        ">Scissors</button>
+    </body>
+</html>
+

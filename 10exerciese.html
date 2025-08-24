@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+    <head>
+        <title>
+            10-exercises sample
+        </title>
+        <style>
+           .button-cart{
+            background-color: rgb(255,216,20);
+           /* padding-left: 25px;
+            padding-right: 25px;
+            padding-bottom: 5px;
+            padding-top: 5px;*/
+            padding: 5px 25px;
+            border-radius: 15px;
+            border: none;
+            cursor: pointer;
+           } 
+           .request-button{
+            background-color: black;
+           /* padding-left: 25px;
+            padding-right: 25px;
+            padding-bottom: 5px;
+            padding-top: 5px;*/
+            padding: 10px 15px;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            color: white;
+           } 
+           .scheudle-button{
+             background-color: rgb(230,230,230);
+           /* padding-left: 25px;
+            padding-right: 25px;
+            padding-bottom: 5px;
+            padding-top: 5px;*/
+            padding: 10px 15px;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            color: black;
+           }
+        </style>
+    </head>
+    <body>
+        <button class = "button-cart">Add to Cart</button>
+        <p></p>
+        <button class = "request-button">Request now</button>
+        <button class = "scheudle-button">Schedule for later</button>
+        <button class = "js-button">Test</button>
+    </body>
+    <script>
+         const button = document.querySelector('.js-button');
+      console.log(button.classList.contains('js-button'));
+    </script>
+</html>

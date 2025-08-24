@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Exercise Functions2</title>
+    </head>
+    <body>
+        <script>
+            function conversiontofaranheit(c){
+               const fa = (c * 9/5) + 32;
+               //const ce = (d - 32) * 5/9;
+                return fa;
+            }
+            function conversiontocelcius(d){
+               //const fa = (c * 9/5) + 32;
+               const ce = (d - 32) * 5/9;
+                return ce;
+            }
+            function converttemp(degrees,units){
+                if(units === 'C'){
+                const result = conversiontofaranheit(degrees);
+                return `${result}F`;
+                }
+                else if (units === 'F') {
+                    const result = conversiontocelcius(degrees);
+                    return `${Math.floor(result)}C`;
+                }
+            }
+            console.log(converttemp(35,'C'));
+            //console.log(Math.ceil(converttemp((96,'F')));
+            console.log(converttemp(97,'F'));
+        </script>
+    </body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Exercise 2 DOM</title>
+    </head>
+    <body>
+        <button onclick = "
+            onButton('Heads');
+            " class = "heads-button">Heads</button>
+        <button onclick = "
+            onButton('Tails');
+        " class = "tails-button">Tails</button>
+        <p class = "you-heads"></p>
+        <script>
+        // const a = document.querySelector('heads-button').innerText ;
+         //const b = document.querySelector('tails-button').innerText ;
+            function onButton(choice) {
+                onValue(choice);
+            }
+            function onValue(s) {
+                document.querySelector('.you-heads').innerText = `You chose: ${s}`;
+            }
+            
+        </script>
+    </body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+    <head>
+        <title>11g samples exercise</title>
+    </head>
+    <body>
+        <script>
+         /* const arraynum = [4,5,6];
+          console.log(addOne(arraynum));
+          function addOne(array) {
+            let i = 0;
+            while(i < array.length){
+            array[i]+= 1;
+            i++;
+          }
+          return array;
+          }*/
+         /*const numarray = [];
+         let i = 0;
+         console.log(addNum([1,2,3],2));
+         console.log(addNum([1,2,3],3));
+         console.log(addNum([-2,-1,0,99],2));
+         function addNum(array,num) {
+            for (i = 0; i < array.length ; i++){
+                array[i]+= num;
+            }
+            return array;
+         }*/
+       // console.log(addArrays([1,2,3],[4,5,6]));
+        function addArrays(array1, array2) {
+                // Initialize an empty array to store the results
+                const result = []; 
+
+                // Check if the arrays have the same length to avoid errors
+                if (array1.length !== array2.length) {
+                    console.error("Error: Arrays must have the same length.");
+                    return null; // Return null or throw an error
+                }
+
+                // Loop through the arrays and add corresponding elements
+                for (let i = 0; i < array1.length; i++) {
+                    result.push(array1[i] + array2[i]); // Push the sum into the result array
+                }
+                
+                // Return the new array with the sums
+                return result;
+            }
+
+            console.log(addArrays([1, 2, 3], [4, 5, 6]));
+            console.log(addArrays([10, 20], [30, 40]));
+            console.log(addArrays([1, 2, 3], [4, 5]));
+
+        </script>
+    </body>
+</html>
